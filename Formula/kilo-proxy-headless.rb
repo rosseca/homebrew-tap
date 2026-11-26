@@ -4,23 +4,23 @@ class KiloProxyHeadless < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.68.11/kilo-proxy-headless-0.68.11-darwin-amd64.tar.gz"
-      sha256 "f76b2d17ba8d327eb5acff45365a86d01ae8041d57c6a2d92df53dd7b0bb747d"
+      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.0/kilo-proxy-headless-0.69.0-darwin-amd64.tar.gz"
+      sha256 "e57c1d87ab055dfb50703e56b027e6dd8f36ed2543316fbd85c11c342d83ad89"
     end
     on_arm do
-      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.68.11/kilo-proxy-headless-0.68.11-darwin-arm64.tar.gz"
-      sha256 "7d6c286eae7949f96c395bb19e3bae7a17a8c3f24fee9938b42f7157b52c6907"
+      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.0/kilo-proxy-headless-0.69.0-darwin-arm64.tar.gz"
+      sha256 "ecfd8f6bd8b6fc307e118821166a442eb286027f21e7e647f82a95747531509a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.68.11/kilo-proxy-headless-0.68.11-linux-amd64.tar.gz"
-      sha256 "ce9f9ecd10f4d41fdd5a711081581b578edefa78a6a8a51f3b3e63db3ec1c65d"
+      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.0/kilo-proxy-headless-0.69.0-linux-amd64.tar.gz"
+      sha256 "08c4f0c6977f959e1520079946226a0dd32717fba405ffd4ab77c7f7f3c7f050"
     end
     on_arm do
-      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.68.11/kilo-proxy-headless-0.68.11-linux-arm64.tar.gz"
-      sha256 "ae3e7bf4c6be8439ae25266e95c23af7c7a9c3684320457e9093dfabc666d20f"
+      url "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.0/kilo-proxy-headless-0.69.0-linux-arm64.tar.gz"
+      sha256 "1d5118bf41a4498c28e59fa965a53c75ac196f12976371dd695c551828f73fcf"
     end
   end
 
