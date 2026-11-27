@@ -1,9 +1,9 @@
 cask "kilo-proxy" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.69.1"
-  sha256 arm:   "bcebf3b8646f0b553f275a048c5a5208099888611c1e8c9f557cb593eab05c57",
-         intel: "3e0feb603b8bf44bd4d95afb831baa9d5e659e31f42f1db85f7cca31cd2d8e20"
+  version "0.69.2"
+  sha256 arm:   "7e66cd2817563a94a2ec7141cc3d7a013d3f6bf2b6faf469f913f3c058f3da7f",
+         intel: "ee8607bb01391703e68a8c789153524ad5fbf33a8bd29c03e72cc1b2584d5e3d"
 
   url "https://github.com/rosseca/kilo-proxy/releases/download/v#{version}/kilo-proxy-#{version}-darwin-#{arch}.zip"
   name "Kilo Proxy"
