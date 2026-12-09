@@ -2,8 +2,8 @@ class KiloProxyDesktop < Formula
   desc "Native desktop proxy for Kilo credits and supported agent clients"
   homepage "https://github.com/rosseca/kilo-proxy"
   url "https://github.com/rosseca/kilo-proxy.git",
-      tag:      "v0.69.3",
-      revision: "61f0e5abfd1ff5a5e6b1c6de6ba327ef5e6b822a"
+      tag:      "v0.69.4",
+      revision: "3daf21012d39ce8f3e2e5ec82912b40663c50300"
 
   depends_on "go" => :build
   depends_on "pkgconf" => :build

@@ -1,90 +1,90 @@
 {
   "assets": [
     {
-      "id": 830973435,
+      "id": 854327863,
       "name": "SHA256SUMS.txt",
-      "sha256": "8c3cb8409612e62781d240a4f8f919c50f6a947a5d94c5a94102f2c5ee28f745",
+      "sha256": "3f2869fa8ad799a154403bd2f55c4f77ea00d6f484bb0439c01362baaaef1cbc",
       "size": 1062,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/SHA256SUMS.txt"
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/SHA256SUMS.txt"
     },
     {
-      "id": 830973314,
-      "name": "kilo-proxy-0.69.3-darwin-amd64.zip",
-      "sha256": "5ba37bef0c5220665f03a9c39486f5bd1ae59900a4adfb1125be044fc40f0ac0",
-      "size": 13162589,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-0.69.3-darwin-amd64.zip"
+      "id": 854327718,
+      "name": "kilo-proxy-0.69.4-darwin-amd64.zip",
+      "sha256": "8d15f2cc858899ddc65baafdf39fdf1b336de6d0e24a4c3304a85dc7d54369a0",
+      "size": 13164121,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-0.69.4-darwin-amd64.zip"
     },
     {
-      "id": 830973290,
-      "name": "kilo-proxy-0.69.3-darwin-arm64.zip",
-      "sha256": "06ffd9806d22b65c268e1629ed39f6d3ee7b2aca564104dada4b2367c6d9bb84",
-      "size": 12155366,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-0.69.3-darwin-arm64.zip"
+      "id": 854327716,
+      "name": "kilo-proxy-0.69.4-darwin-arm64.zip",
+      "sha256": "ebb1cc1f3264734d69023470eeeea672486f97a61308580887162dc78b8a27f7",
+      "size": 12158370,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-0.69.4-darwin-arm64.zip"
     },
     {
-      "id": 830973289,
-      "name": "kilo-proxy-0.69.3-linux-amd64.tar.gz",
-      "sha256": "306f476c15858595c10bcdc141f5281865b62466750ddae841a2f1975aafbe79",
-      "size": 13776110,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-0.69.3-linux-amd64.tar.gz"
+      "id": 854327725,
+      "name": "kilo-proxy-0.69.4-linux-amd64.tar.gz",
+      "sha256": "0d24d90de2b9662d0351235585f1e99165908070495fdb3fde78111619e86860",
+      "size": 13779146,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-0.69.4-linux-amd64.tar.gz"
     },
     {
-      "id": 830973294,
-      "name": "kilo-proxy-0.69.3-linux-arm64.tar.gz",
-      "sha256": "6775de3f17cca9acd58df15cef80a70195d6de01bb541db4ea84e6b3fa19917c",
-      "size": 12843767,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-0.69.3-linux-arm64.tar.gz"
+      "id": 854327723,
+      "name": "kilo-proxy-0.69.4-linux-arm64.tar.gz",
+      "sha256": "0f951b70d340391aab9227fb9dcf5a805d5fab50e4b836f458c8a45749e1dcf8",
+      "size": 12844684,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-0.69.4-linux-arm64.tar.gz"
     },
     {
-      "id": 830973283,
-      "name": "kilo-proxy-0.69.3-windows-amd64.zip",
-      "sha256": "ba95fca7a127443bb8bf4b93d71cba4507b11bc7d09505280b3ea45d206b8e34",
-      "size": 12846629,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-0.69.3-windows-amd64.zip"
+      "id": 854327719,
+      "name": "kilo-proxy-0.69.4-windows-amd64.zip",
+      "sha256": "f8f319f563f75b6e88f58110999be5ed5eccb06ba0daa1a8df8bdbcb989eb82d",
+      "size": 12851001,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-0.69.4-windows-amd64.zip"
     },
     {
-      "id": 830973374,
-      "name": "kilo-proxy-0.69.3-windows-arm64.zip",
-      "sha256": "eba271226a1968f50a5fd2f220185769583e821f3e43f31c14be904cf2fdb59f",
-      "size": 11926770,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-0.69.3-windows-arm64.zip"
+      "id": 854327786,
+      "name": "kilo-proxy-0.69.4-windows-arm64.zip",
+      "sha256": "5bc16e4aeb2fc66932f8aa122ee7ba04e435296e24842d914feef45ac9118f4d",
+      "size": 11928367,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-0.69.4-windows-arm64.zip"
     },
     {
-      "id": 830973395,
-      "name": "kilo-proxy-headless-0.69.3-darwin-amd64.tar.gz",
-      "sha256": "80ff312ce45c9620b9ee4cebc324259b27075eebe8e42f6b280b0ec2d9b95fe5",
-      "size": 8180541,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-headless-0.69.3-darwin-amd64.tar.gz"
+      "id": 854327792,
+      "name": "kilo-proxy-headless-0.69.4-darwin-amd64.tar.gz",
+      "sha256": "009bbb81c60406eff3603700a00ee06197751f4c93aa2b7c0ee3a2fe66bd667f",
+      "size": 8181475,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-headless-0.69.4-darwin-amd64.tar.gz"
     },
     {
-      "id": 830973391,
-      "name": "kilo-proxy-headless-0.69.3-darwin-arm64.tar.gz",
-      "sha256": "0acbd921b4e864a8de8430f16d392802c761286cca64b666f697081ee0f8314a",
-      "size": 7732684,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-headless-0.69.3-darwin-arm64.tar.gz"
+      "id": 854327787,
+      "name": "kilo-proxy-headless-0.69.4-darwin-arm64.tar.gz",
+      "sha256": "7b5330f4a7ffb5158a744d03a3e12b044c3d095a8be6109a9a3b7b09d8a63df9",
+      "size": 7738191,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-headless-0.69.4-darwin-arm64.tar.gz"
     },
     {
-      "id": 830973393,
-      "name": "kilo-proxy-headless-0.69.3-linux-amd64.tar.gz",
-      "sha256": "4cc6b887e453d38b3eecaac8221fccac4416c4b593d0b0622b0382c957e04bf7",
-      "size": 8204879,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-headless-0.69.3-linux-amd64.tar.gz"
+      "id": 854327790,
+      "name": "kilo-proxy-headless-0.69.4-linux-amd64.tar.gz",
+      "sha256": "d4cb3d5afb4b4d16cf0c3c3d446a596399511f879d87340b7afea57099ffb178",
+      "size": 8207823,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-headless-0.69.4-linux-amd64.tar.gz"
     },
     {
-      "id": 830973396,
-      "name": "kilo-proxy-headless-0.69.3-linux-arm64.tar.gz",
-      "sha256": "425625ff1aa5cbff3078d7783fd62b13bff18597524097aaf86e304f6e29f7c3",
-      "size": 7640210,
-      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.3/kilo-proxy-headless-0.69.3-linux-arm64.tar.gz"
+      "id": 854327795,
+      "name": "kilo-proxy-headless-0.69.4-linux-arm64.tar.gz",
+      "sha256": "16eeabf7d039317871e5e4a4d04d2b9f956b3991c637dfe0e8922b9b65a60097",
+      "size": 7642310,
+      "url": "https://github.com/rosseca/kilo-proxy/releases/download/v0.69.4/kilo-proxy-headless-0.69.4-linux-arm64.tar.gz"
     }
   ],
-  "commit": "61f0e5abfd1ff5a5e6b1c6de6ba327ef5e6b822a",
-  "publishedAt": "2026-12-04T07:19:06Z",
-  "releaseId": 468811852,
-  "releaseUrl": "https://github.com/rosseca/kilo-proxy/releases/tag/v0.69.3",
+  "commit": "3daf21012d39ce8f3e2e5ec82912b40663c50300",
+  "publishedAt": "2026-12-09T07:48:45Z",
+  "releaseId": 474836718,
+  "releaseUrl": "https://github.com/rosseca/kilo-proxy/releases/tag/v0.69.4",
   "repository": "rosseca/kilo-proxy",
   "schemaVersion": 1,
-  "tag": "v0.69.3",
-  "tagObject": "f085095c16547961daac0629ce6336b7b6c395e5",
-  "version": "0.69.3"
+  "tag": "v0.69.4",
+  "tagObject": "0c47d09be1b6767513c22b494b5eb972b808f1a1",
+  "version": "0.69.4"
 }
