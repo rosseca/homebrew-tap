@@ -52,9 +52,12 @@ def parse_version(version: object) -> tuple[int, int, int]:
 
 def package_names(version: str) -> list[str]:
     parse_version(version)
+    # 0.70.1 shipped on macOS and Linux only. Keep this release verifiable
+    # when it becomes the previous version during the next tap update.
+    desktop_systems = ("darwin", "linux") if version == "0.70.1" else ("darwin", "linux", "windows")
     return sorted(
         [f"kilo-proxy-{version}-{system}-{arch}.{'zip' if system in ('darwin', 'windows') else 'tar.gz'}"
-         for system in ("darwin", "linux", "windows") for arch in ("amd64", "arm64")]
+         for system in desktop_systems for arch in ("amd64", "arm64")]
         + [f"kilo-proxy-headless-{version}-{system}-{arch}.tar.gz"
            for system in ("darwin", "linux") for arch in ("amd64", "arm64")]
     )
@@ -164,7 +167,8 @@ def release_metadata(release: dict, tag_object: str, commit: str) -> dict | None
     require(isinstance(release.get("published_at"), str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", release["published_at"]) is not None, "Invalid publication timestamp")
     expected = set(package_names(version)) | {"SHA256SUMS.txt"}
     assets = release.get("assets")
-    require(isinstance(assets, list) and len(assets) == len(expected), "Release must contain exactly ten packages and SHA256SUMS.txt")
+    count = "eight" if len(expected) == 9 else "ten"
+    require(isinstance(assets, list) and len(assets) == len(expected), f"Release must contain exactly {count} packages and SHA256SUMS.txt")
     normalized = []
     seen: set[str] = set()
     for asset in assets:
